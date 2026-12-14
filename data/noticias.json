@@ -1,5 +1,13 @@
 [
   {
+    "id": "socios-formadores-tec-monterrey-cooperacion-internacional",
+    "titulo": "Ahora también formamos en cooperación internacional",
+    "resumen": "Somos socios formadores del Tecnológico de Monterrey, Campus Ciudad de México, en la clase \"International Cooperation\", donde impartimos clases sobre cooperación internacional y construcción de paz.",
+    "tag": "Docencia",
+    "fecha": "2026-10-01",
+    "portada": "img/noticias/tec-monterrey.jpg"
+  },
+  {
     "id": "espacio-publico-construye-paz",
     "titulo": "Investigamos cómo el espacio público construye la paz",
     "resumen": "Iniciamos una investigación propia sobre el papel que desempeña la apropiación del espacio público en la construcción de paz y el fortalecimiento de los vínculos comunitarios.",
