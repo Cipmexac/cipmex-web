@@ -1,5 +1,27 @@
 [
   {
+    "id": "la-noche-y-sus-reglas",
+    "titulo": "La noche y sus reglas",
+    "resumen": "Entre la pista oscura que facilitaba el acoso y las mesas donde se cantan historias de desamor, la noche sigue regulando cómo deben ser, amar y disfrutar las mujeres; como violencia cultural según Galtung, esas miradas, juicios e historias normalizan desigualdades que impiden vivir la noche sin miedo.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Victoria Saucedo",
+    "autorSlug": "victoria",
+    "autorFoto": "img/victoria-saucedo.jpg",
+    "tema": [
+      "Género y paz",
+      "Violencia estructural"
+    ],
+    "temaSlug": [
+      "genero",
+      "violencia"
+    ],
+    "fecha": "2026-12-11",
+    "portada": "img/columnas/portada-la-noche-y-sus-reglas.jpg",
+    "link": "publicaciones/columnas/sol/la-noche-y-sus-reglas.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/la-noche-y-sus-reglas-33521770"
+  },
+  {
     "id": "guasave-a-puerta-cerrada",
     "titulo": "Guasave, a puerta cerrada",
     "resumen": "Tras la captura del Chapo Isidro en Guasave, transportistas, párrocos, escuelas y comercios decidieron cerrar sus puertas; esas respuestas cotidianas, que no aparecen en las cifras de homicidios, muestran el costo de la inseguridad y la necesidad de medir la paz con indicadores definidos por las propias comunidades.",
