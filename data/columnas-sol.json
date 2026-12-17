@@ -951,5 +951,26 @@
     "portada": "img/columnas/portada-el-auto-necesidad-o-privilegio.jpg",
     "link": "publicaciones/columnas/sol/el-auto-necesidad-o-privilegio.html",
     "original": "https://oem.com.mx/elsoldemexico/analisis/el-auto-necesidad-o-privilegio-33215956"
+  },
+  {
+    "id": "el-dia-despues-en-venezuela",
+    "titulo": "El día después en Venezuela",
+    "resumen": "Aunque la captura de Maduro por el gobierno de Trump genere alivio, la paz no se construye en el desenlace sino en el día después; sin verdad, reparación y garantías de no repetición, y con una transición impuesta desde fuera, la justicia se queda en un cambio de actores: el reto es que sea la sociedad venezolana quien la construya.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Natalia Pérez",
+    "autorSlug": "natalia-perez",
+    "tema": [
+      "Mundo",
+      "Geopolítica"
+    ],
+    "temaSlug": [
+      "mundo",
+      "geopolitica"
+    ],
+    "fecha": "2026-01-09",
+    "portada": "img/columnas/portada-el-dia-despues-en-venezuela.jpg",
+    "link": "publicaciones/columnas/sol/el-dia-despues-en-venezuela.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/el-dia-despues-en-venezuela-27572226"
   }
 ]
