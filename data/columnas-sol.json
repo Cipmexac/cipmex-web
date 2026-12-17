@@ -1,5 +1,27 @@
 [
   {
+    "id": "defender-la-vida-y-pagar-con-la-muerte",
+    "titulo": "Defender la vida y pagar con la muerte",
+    "resumen": "El juicio por el asesinato del defensor amazónico Quinto Inuma en Perú es una excepción en una región donde la violencia contra quienes defienden el territorio queda impune; desde la paz positiva, proteger a las personas defensoras es condición para cualquier política ambiental y de desarrollo sostenible.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Thali Kleinfinger",
+    "autorSlug": "thali",
+    "autorFoto": "img/thali-kleinfinger.jpg",
+    "tema": [
+      "México",
+      "Violencia estructural"
+    ],
+    "temaSlug": [
+      "mexico",
+      "violencia"
+    ],
+    "fecha": "2026-01-23",
+    "portada": "img/columnas/portada-defender-la-vida-y-pagar-con-la-muerte.jpg",
+    "link": "publicaciones/columnas/sol/defender-la-vida-y-pagar-con-la-muerte.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/defender-la-vida-y-pagar-con-la-muerte-27872903"
+  },
+  {
     "id": "el-costo-de-vivir-con-prisa",
     "titulo": "El costo de vivir con prisa",
     "resumen": "La aceleración convirtió la velocidad en norma: con datos de la ENOE y de la OMS y la OIT sobre jornadas largas, y las ideas de Thompson, Galtung y Rosa, esta columna muestra la prisa como un arreglo social que reparte desigualmente el tiempo y adelgaza la convivencia.",
