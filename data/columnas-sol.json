@@ -1,5 +1,27 @@
 [
   {
+    "id": "el-costo-de-vivir-con-prisa",
+    "titulo": "El costo de vivir con prisa",
+    "resumen": "La aceleración convirtió la velocidad en norma: con datos de la ENOE y de la OMS y la OIT sobre jornadas largas, y las ideas de Thompson, Galtung y Rosa, esta columna muestra la prisa como un arreglo social que reparte desigualmente el tiempo y adelgaza la convivencia.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Daniela Manzanarez",
+    "autorSlug": "daniela",
+    "autorFoto": "img/daniela-manzanarez.jpg",
+    "tema": [
+      "Violencia estructural",
+      "Cohesión social"
+    ],
+    "temaSlug": [
+      "violencia",
+      "cohesion"
+    ],
+    "fecha": "2026-01-30",
+    "portada": "img/columnas/portada-el-costo-de-vivir-con-prisa.jpg",
+    "link": "publicaciones/columnas/sol/el-costo-de-vivir-con-prisa.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/el-costo-de-vivir-con-prisa-28062880"
+  },
+  {
     "id": "la-noche-y-sus-reglas",
     "titulo": "La noche y sus reglas",
     "resumen": "Entre la pista oscura que facilitaba el acoso y las mesas donde se cantan historias de desamor, la noche sigue regulando cómo deben ser, amar y disfrutar las mujeres; como violencia cultural según Galtung, esas miradas, juicios e historias normalizan desigualdades que impiden vivir la noche sin miedo.",
