@@ -972,5 +972,20 @@
     "portada": "img/columnas/portada-el-dia-despues-en-venezuela.jpg",
     "link": "publicaciones/columnas/sol/el-dia-despues-en-venezuela.html",
     "original": "https://oem.com.mx/elsoldemexico/analisis/el-dia-despues-en-venezuela-27572226"
+  },
+  {
+    "id": "nuevo-ano-nuevo-nosotros",
+    "titulo": "Nuevo año, nuevo nosotros",
+    "resumen": "El inicio de año suele traer propósitos individuales, pero desde la “era del vacío” de Lipovetsky el hiperindividualismo ha fragmentado comunidades y reducido la paz a ausencia de conflicto; la paz positiva exige reconectar con un “nosotros” y asumir que el bienestar personal depende del común.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Valentina Berdiales",
+    "autorSlug": "valentina-berdiales",
+    "tema": "Cohesión social",
+    "temaSlug": "cohesion",
+    "fecha": "2026-01-02",
+    "portada": "img/columnas/portada-nuevo-ano-nuevo-nosotros.jpg",
+    "link": "publicaciones/columnas/sol/nuevo-ano-nuevo-nosotros.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/nuevo-ano-nuevo-nosotros-27475040"
   }
 ]
