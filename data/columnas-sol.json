@@ -1,71 +1,5 @@
 [
   {
-    "id": "mi-algoritmo-me-miente-y-el-tuyo-a-ti-tambien",
-    "titulo": "Mi algoritmo me miente y el tuyo a ti también",
-    "resumen": "Los algoritmos de las redes sociales nos hacen creer que lo que vemos es la única verdad, convierten el desacuerdo en enemistad y dejan terreno fértil a gobiernos polarizadores; salir de la burbuja y compartir nuestras perspectivas es condición para construir paz.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "2 min",
-    "autor": "Goretty Espíndola",
-    "autorSlug": "goretty",
-    "autorFoto": "img/goretty-espindola.jpg",
-    "tema": [
-      "Mundo",
-      "Cohesión social"
-    ],
-    "temaSlug": [
-      "mundo",
-      "cohesion"
-    ],
-    "fecha": "2026-01-16",
-    "portada": "img/columnas/portada-mi-algoritmo-me-miente-y-el-tuyo-a-ti-tambien.jpg",
-    "link": "publicaciones/columnas/sol/mi-algoritmo-me-miente-y-el-tuyo-a-ti-tambien.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/mi-algoritmo-me-miente-y-el-tuyo-a-ti-tambien-27695243"
-  },
-  {
-    "id": "defender-la-vida-y-pagar-con-la-muerte",
-    "titulo": "Defender la vida y pagar con la muerte",
-    "resumen": "El juicio por el asesinato del defensor amazónico Quinto Inuma en Perú es una excepción en una región donde la violencia contra quienes defienden el territorio queda impune; desde la paz positiva, proteger a las personas defensoras es condición para cualquier política ambiental y de desarrollo sostenible.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "2 min",
-    "autor": "Thali Kleinfinger",
-    "autorSlug": "thali",
-    "autorFoto": "img/thali-kleinfinger.jpg",
-    "tema": [
-      "México",
-      "Violencia estructural"
-    ],
-    "temaSlug": [
-      "mexico",
-      "violencia"
-    ],
-    "fecha": "2026-01-23",
-    "portada": "img/columnas/portada-defender-la-vida-y-pagar-con-la-muerte.jpg",
-    "link": "publicaciones/columnas/sol/defender-la-vida-y-pagar-con-la-muerte.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/defender-la-vida-y-pagar-con-la-muerte-27872903"
-  },
-  {
-    "id": "el-costo-de-vivir-con-prisa",
-    "titulo": "El costo de vivir con prisa",
-    "resumen": "La aceleración convirtió la velocidad en norma: con datos de la ENOE y de la OMS y la OIT sobre jornadas largas, y las ideas de Thompson, Galtung y Rosa, esta columna muestra la prisa como un arreglo social que reparte desigualmente el tiempo y adelgaza la convivencia.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "2 min",
-    "autor": "Daniela Manzanarez",
-    "autorSlug": "daniela",
-    "autorFoto": "img/daniela-manzanarez.jpg",
-    "tema": [
-      "Violencia estructural",
-      "Cohesión social"
-    ],
-    "temaSlug": [
-      "violencia",
-      "cohesion"
-    ],
-    "fecha": "2026-01-30",
-    "portada": "img/columnas/portada-el-costo-de-vivir-con-prisa.jpg",
-    "link": "publicaciones/columnas/sol/el-costo-de-vivir-con-prisa.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/el-costo-de-vivir-con-prisa-28062880"
-  },
-  {
     "id": "la-noche-y-sus-reglas",
     "titulo": "La noche y sus reglas",
     "resumen": "Entre la pista oscura que facilitaba el acoso y las mesas donde se cantan historias de desamor, la noche sigue regulando cómo deben ser, amar y disfrutar las mujeres; como violencia cultural según Galtung, esas miradas, juicios e historias normalizan desigualdades que impiden vivir la noche sin miedo.",
@@ -110,6 +44,227 @@
     "original": "https://oem.com.mx/elsoldemexico/analisis/guasave-a-puerta-cerrada-33324317"
   },
   {
+    "id": "el-auto-necesidad-o-privilegio",
+    "titulo": "El auto, ¿necesidad o privilegio?",
+    "resumen": "Mantener un auto cuesta al menos $3,300 al mes, más de 20% del ingreso para casi la mitad de los trabajadores; aun así el parque vehicular crece mientras el transporte público cobra su costo en tiempo, una forma de violencia estructural que una planeación urbana centrada en el transporte colectivo podría revertir.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "María Paula Flores",
+    "autorSlug": "maria-paula",
+    "autorFoto": "img/maria-paula-flores.jpg",
+    "tema": [
+      "México",
+      "Violencia estructural"
+    ],
+    "temaSlug": [
+      "mexico",
+      "violencia"
+    ],
+    "fecha": "2026-11-20",
+    "portada": "img/columnas/portada-el-auto-necesidad-o-privilegio.jpg",
+    "link": "publicaciones/columnas/sol/el-auto-necesidad-o-privilegio.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/el-auto-necesidad-o-privilegio-33215956"
+  },
+  {
+    "id": "israel-el-desafio-de-construir-paz-en-una-sociedad-dividida",
+    "titulo": "Israel: el desafío de construir paz en una sociedad dividida",
+    "resumen": "Tras las elecciones, el presidente Herzog encargó a Gadi Eisenkot formar gobierno aunque el Likud obtuvo más escaños; la fragmentación política, el juicio a Netanyahu y las disputas judiciales y militares ponen a prueba la capacidad de las instituciones de Israel para sostener una paz positiva en una sociedad dividida.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Alejandra Nurko Benbassat",
+    "autorSlug": "alejandra",
+    "autorFoto": "img/alejandra-nurko.jpg",
+    "tema": [
+      "Mundo",
+      "Geopolítica",
+      "Cohesión social"
+    ],
+    "temaSlug": [
+      "mundo",
+      "geopolitica",
+      "cohesion"
+    ],
+    "fecha": "2026-11-13",
+    "portada": "img/columnas/portada-israel-el-desafio-de-construir-paz-en-una-sociedad-dividida.jpg",
+    "link": "publicaciones/columnas/sol/israel-el-desafio-de-construir-paz-en-una-sociedad-dividida.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/israel-el-desafio-de-construir-paz-en-una-sociedad-dividida-33103962"
+  },
+  {
+    "id": "la-islamofobia-no-necesita-pasaporte",
+    "titulo": "La islamofobia no necesita pasaporte",
+    "resumen": "Tras los fallos que permiten el hiyab en la foto del pasaporte mexicano, los comentarios de odio en redes y las imágenes generadas con IA revelan una islamofobia que, como violencia cultural según Galtung, debilita la paz positiva; la educación y la información veraz son la respuesta.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Patricio Álvarez",
+    "autorSlug": "patricio",
+    "autorFoto": "img/patricio-alvarez.jpg",
+    "tema": [
+      "México",
+      "Violencia estructural",
+      "Cohesión social"
+    ],
+    "temaSlug": [
+      "mexico",
+      "violencia",
+      "cohesion"
+    ],
+    "fecha": "2026-11-06",
+    "portada": "img/columnas/portada-la-islamofobia-no-necesita-pasaporte.jpg",
+    "link": "publicaciones/columnas/sol/la-islamofobia-no-necesita-pasaporte.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/la-islamofobia-no-necesita-pasaporte-32980596"
+  },
+  {
+    "id": "confianza-y-violencia",
+    "titulo": "Confianza y violencia",
+    "resumen": "Las protestas estudiantiles en Francia, marcadas por miles de detenciones de menores y episodios de violencia, plantean qué tanta confianza en el Estado pueden construir los adolescentes cuando su primera experiencia de participación política es la represión y el miedo.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Fernando de la Parra",
+    "autorSlug": "fernando",
+    "tema": [
+      "Mundo",
+      "Violencia estructural"
+    ],
+    "temaSlug": [
+      "mundo",
+      "violencia"
+    ],
+    "fecha": "2026-10-30",
+    "portada": "img/columnas/portada-confianza-y-violencia.jpg",
+    "link": "publicaciones/columnas/sol/confianza-y-violencia.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/confianza-y-violencia-32862370"
+  },
+  {
+    "id": "lo-que-no-se-ve-tambien-se-gobierna",
+    "titulo": "Lo que no se ve también se gobierna",
+    "resumen": "Con diez mil personas marchando en Guadalajara por agua limpia y miles de solicitudes por desabasto en Iztapalapa, la crisis del agua muestra que gobernar también es mantener lo que no se ve y anticiparse a los problemas, en lugar de esperar a que sean visibles.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Thali Kleinfinger",
+    "autorSlug": "thali",
+    "autorFoto": "img/thali-kleinfinger.jpg",
+    "tema": [
+      "México",
+      "Violencia estructural"
+    ],
+    "temaSlug": [
+      "mexico",
+      "violencia"
+    ],
+    "fecha": "2026-10-23",
+    "portada": "img/columnas/portada-lo-que-no-se-ve-tambien-se-gobierna.jpg",
+    "link": "publicaciones/columnas/sol/lo-que-no-se-ve-tambien-se-gobierna.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/lo-que-no-se-ve-tambien-se-gobierna-32737406"
+  },
+  {
+    "id": "paz-y-justicia-el-nobel-2026-a-navi-pillay",
+    "titulo": "Paz y justicia: el Nobel 2026 a Navi Pillay",
+    "resumen": "El Nobel de la Paz 2026 a la jurista Navi Pillay permite ver cómo investigar crímenes internacionales y garantizar derechos contribuye a la paz positiva, en un momento en que el derecho internacional pierde peso.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Alexa Munguía",
+    "autorSlug": "alexa",
+    "autorFoto": "img/alexa-munguia.jpg",
+    "tema": [
+      "Mundo",
+      "Geopolítica",
+      "Violencia estructural"
+    ],
+    "temaSlug": [
+      "mundo",
+      "geopolitica",
+      "violencia"
+    ],
+    "fecha": "2026-10-16",
+    "portada": "img/columnas/portada-paz-y-justicia-el-nobel-2026-a-navi-pillay.jpg",
+    "link": "publicaciones/columnas/sol/paz-y-justicia-el-nobel-2026-a-navi-pillay.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/paz-y-justicia-el-nobel-2026-a-navi-pillay-32617221"
+  },
+  {
+    "id": "puede-existir-una-sociedad-pacifica-sin-seguridad-para-las-mujeres",
+    "titulo": "¿Puede existir una sociedad pacífica sin seguridad para las mujeres?",
+    "resumen": "El caso de Jane Doe contra Cornell y la fraternidad Chi Phi muestra que el avance de las mujeres en la educación superior no basta si las instituciones no garantizan su seguridad, condición indispensable para una sociedad pacífica.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Daniela Tapia",
+    "autorSlug": "daniela-tapia",
+    "autorFoto": "img/daniela-tapia.jpg",
+    "tema": [
+      "Mundo",
+      "Violencia estructural",
+      "Cohesión social"
+    ],
+    "temaSlug": [
+      "mundo",
+      "violencia",
+      "cohesion"
+    ],
+    "fecha": "2026-10-09",
+    "portada": "img/columnas/portada-puede-existir-una-sociedad-pacifica-sin-seguridad-para-las-mujeres.jpg",
+    "link": "publicaciones/columnas/sol/puede-existir-una-sociedad-pacifica-sin-seguridad-para-las-mujeres.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/puede-existir-una-sociedad-pacifica-sin-seguridad-para-las-mujeres-32498095"
+  },
+  {
+    "id": "quien-decide-que-nos-indigna",
+    "titulo": "¿Quién decide qué nos indigna?",
+    "resumen": "Cuando las noticias dejan de ser homogéneas y cada quien recibe una realidad informativa distinta, conviene preguntarse quién interviene en esa construcción y qué conflictos quedan fuera de la conversación.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "3 min",
+    "autor": "Victoria Saucedo",
+    "autorSlug": "victoria",
+    "autorFoto": "img/victoria-saucedo.jpg",
+    "tema": [
+      "Mundo",
+      "Cohesión social"
+    ],
+    "temaSlug": [
+      "mundo",
+      "cohesion"
+    ],
+    "fecha": "2026-10-02",
+    "portada": "img/columnas/portada-quien-decide-que-nos-indigna.jpg",
+    "link": "publicaciones/columnas/sol/quien-decide-que-nos-indigna.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/quien-decide-que-nos-indigna-32379892"
+  },
+  {
+    "id": "el-antisemitismo-que-aparece-como-pregunta",
+    "titulo": "El antisemitismo que aparece como pregunta",
+    "resumen": "A partir de un incidente en la sinagoga Maguén David y un video viral sobre Polanco, una reflexión sobre cómo la violencia cultural de Galtung normaliza el antisemitismo disfrazado de pregunta.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "3 min",
+    "autor": "Daniela Manzanarez",
+    "autorSlug": "daniela",
+    "autorFoto": "img/daniela-manzanarez.jpg",
+    "tema": [
+      "Violencia estructural",
+      "México"
+    ],
+    "temaSlug": [
+      "violencia",
+      "mexico"
+    ],
+    "fecha": "2026-09-25",
+    "portada": "img/columnas/portada-el-antisemitismo-que-aparece-como-pregunta.jpg",
+    "link": "publicaciones/columnas/sol/el-antisemitismo-que-aparece-como-pregunta.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/el-antisemitismo-que-aparece-como-pregunta-32245017"
+  },
+  {
+    "id": "doce-respuestas-para-pensar-la-paz",
+    "titulo": "Doce respuestas para pensar la paz",
+    "resumen": "Un video escolar donde doce adolescentes nombran los problemas estructurales de México muestra que estas carencias no son aisladas, y que la voz de las nuevas generaciones es parte activa de la paz positiva.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "María Paula Flores",
+    "autorSlug": "maria-paula",
+    "autorFoto": "img/maria-paula-flores.jpg",
+    "tema": "México",
+    "temaSlug": "mexico",
+    "fecha": "2026-09-18",
+    "portada": "img/columnas/portada-doce-respuestas-paz.jpg",
+    "link": "publicaciones/columnas/sol/doce-respuestas-para-pensar-la-paz.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/doce-respuestas-para-pensar-la-paz-32132200"
+  },
+  {
     "id": "11s-25-anos",
     "titulo": "11-S: 25 años después",
     "resumen": "A 25 años de los atentados del 11 de septiembre, qué aprendimos sobre responder a la violencia con más violencia y qué significa construir paz.",
@@ -142,28 +297,6 @@
     "original": "https://oem.com.mx/elsoldemexico/analisis/cuando-la-violencia-empieza-a-gobernar-31885516"
   },
   {
-    "id": "el-antisemitismo-que-aparece-como-pregunta",
-    "titulo": "El antisemitismo que aparece como pregunta",
-    "resumen": "A partir de un incidente en la sinagoga Maguén David y un video viral sobre Polanco, una reflexión sobre cómo la violencia cultural de Galtung normaliza el antisemitismo disfrazado de pregunta.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "3 min",
-    "autor": "Daniela Manzanarez",
-    "autorSlug": "daniela",
-    "autorFoto": "img/daniela-manzanarez.jpg",
-    "tema": [
-      "Violencia estructural",
-      "México"
-    ],
-    "temaSlug": [
-      "violencia",
-      "mexico"
-    ],
-    "fecha": "2026-09-25",
-    "portada": "img/columnas/portada-el-antisemitismo-que-aparece-como-pregunta.jpg",
-    "link": "publicaciones/columnas/sol/el-antisemitismo-que-aparece-como-pregunta.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/el-antisemitismo-que-aparece-como-pregunta-32245017"
-  },
-  {
     "id": "el-derecho-a-habitar",
     "titulo": "El derecho a habitar",
     "resumen": "Entre la gentrificación, los topes a la renta y la ocupación de las banquetas por comercios, el acceso a la Ciudad de México se ha vuelto una cuestión de capacidad de pago que rompe con la paz urbana.",
@@ -185,22 +318,6 @@
     "original": "https://oem.com.mx/elsoldemexico/analisis/el-derecho-a-habitar-31772383"
   },
   {
-    "id": "de-la-cancha-al-algoritmo",
-    "titulo": "De la cancha al algoritmo",
-    "resumen": "Tras el Mundial, los discursos de polarización y las cámaras de eco muestran cómo los algoritmos de las redes sociales premian la confrontación por encima del entendimiento.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "3 min",
-    "autor": "Patricio Álvarez",
-    "autorSlug": "patricio",
-    "autorFoto": "img/patricio-alvarez.jpg",
-    "tema": "Mundo",
-    "temaSlug": "mundo",
-    "fecha": "2026-08-07",
-    "portada": "img/columnas/portada-de-la-cancha-al-algoritmo.jpg",
-    "link": "publicaciones/columnas/sol/de-la-cancha-al-algoritmo.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/de-la-cancha-al-algoritmo-31461259"
-  },
-  {
     "id": "capitalismo-tardio-necesita-idolos",
     "titulo": "El capitalismo tardío necesita ídolos",
     "resumen": "La colaboración entre BTS y Google Gemini muestra cómo el poder suave de la cultura pop ayuda a suavizar la percepción pública sobre la inteligencia artificial y las grandes tecnológicas.",
@@ -217,22 +334,6 @@
     "original": "https://oem.com.mx/elsoldemexico/analisis/el-capitalismo-tardio-necesita-idolos-31663795"
   },
   {
-    "id": "doce-respuestas-para-pensar-la-paz",
-    "titulo": "Doce respuestas para pensar la paz",
-    "resumen": "Un video escolar donde doce adolescentes nombran los problemas estructurales de México muestra que estas carencias no son aisladas, y que la voz de las nuevas generaciones es parte activa de la paz positiva.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "2 min",
-    "autor": "María Paula Flores",
-    "autorSlug": "maria-paula",
-    "autorFoto": "img/maria-paula-flores.jpg",
-    "tema": "México",
-    "temaSlug": "mexico",
-    "fecha": "2026-09-18",
-    "portada": "img/columnas/portada-doce-respuestas-paz.jpg",
-    "link": "publicaciones/columnas/sol/doce-respuestas-para-pensar-la-paz.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/doce-respuestas-para-pensar-la-paz-32132200"
-  },
-  {
     "id": "por-que-se-repiten-las-crisis",
     "titulo": "¿Por qué se repiten las crisis?",
     "resumen": "El cruce migratorio en Ceuta y sus 96 muertes se explican con el triángulo de la violencia: lo que se ve, las estructuras que lo producen y las narrativas que lo hacen aceptable.",
@@ -246,6 +347,22 @@
     "portada": "img/columnas/portada-ceuta-crisis.jpg",
     "link": "publicaciones/columnas/sol/por-que-se-repiten-las-crisis.html",
     "original": "https://oem.com.mx/elsoldemexico/analisis/por-que-se-repiten-las-crisis-31557876"
+  },
+  {
+    "id": "de-la-cancha-al-algoritmo",
+    "titulo": "De la cancha al algoritmo",
+    "resumen": "Tras el Mundial, los discursos de polarización y las cámaras de eco muestran cómo los algoritmos de las redes sociales premian la confrontación por encima del entendimiento.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "3 min",
+    "autor": "Patricio Álvarez",
+    "autorSlug": "patricio",
+    "autorFoto": "img/patricio-alvarez.jpg",
+    "tema": "Mundo",
+    "temaSlug": "mundo",
+    "fecha": "2026-08-07",
+    "portada": "img/columnas/portada-de-la-cancha-al-algoritmo.jpg",
+    "link": "publicaciones/columnas/sol/de-la-cancha-al-algoritmo.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/de-la-cancha-al-algoritmo-31461259"
   },
   {
     "id": "paz-bajo-la-lluvia",
@@ -361,6 +478,27 @@
     "original": "https://oem.com.mx/elsoldemexico/analisis/el-tiempo-como-condicion-de-paz-30772866"
   },
   {
+    "id": "90-minutos-de-paz",
+    "titulo": "90 minutos de paz",
+    "resumen": "Mientras México celebraba el partido inaugural del Mundial, maestros, madres buscadoras y otros colectivos seguían protestando. El fútbol muestra nuestra capacidad de generar identidad compartida, pero también quién queda fuera de ella.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "3 min",
+    "autor": "Sebastian Litmanovich",
+    "autorSlug": "sebastian-litmanovich",
+    "tema": [
+      "México",
+      "Cohesión social"
+    ],
+    "temaSlug": [
+      "mexico",
+      "cohesion"
+    ],
+    "fecha": "2026-06-19",
+    "portada": "img/columnas/portada-90-minutos-de-paz.jpg",
+    "link": "publicaciones/columnas/sol/90-minutos-de-paz.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/90-minutos-de-paz-30623069"
+  },
+  {
     "id": "el-huracan-antes-de-la-paz",
     "titulo": "El huracán antes de la paz",
     "resumen": "A puertas del Mundial, las cifras de desaparecidos y violencia recuerdan que la unidad mundialista no puede sostenerse solo en la celebración: requiere condiciones mínimas de paz positiva.",
@@ -407,27 +545,6 @@
     "original": "https://oem.com.mx/elsoldemexico/analisis/las-utopias-que-si-existen-30362421"
   },
   {
-    "id": "90-minutos-de-paz",
-    "titulo": "90 minutos de paz",
-    "resumen": "Mientras México celebraba el partido inaugural del Mundial, maestros, madres buscadoras y otros colectivos seguían protestando. El fútbol muestra nuestra capacidad de generar identidad compartida, pero también quién queda fuera de ella.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "3 min",
-    "autor": "Sebastian Litmanovich",
-    "autorSlug": "sebastian-litmanovich",
-    "tema": [
-      "México",
-      "Cohesión social"
-    ],
-    "temaSlug": [
-      "mexico",
-      "cohesion"
-    ],
-    "fecha": "2026-06-19",
-    "portada": "img/columnas/portada-90-minutos-de-paz.jpg",
-    "link": "publicaciones/columnas/sol/90-minutos-de-paz.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/90-minutos-de-paz-30623069"
-  },
-  {
     "id": "cambiando-el-dilema-del-desarrollo",
     "titulo": "Cambiando el dilema del desarrollo: el poder de la sociedad civil",
     "resumen": "Ante megaproyectos y desarrollos que amenazan zonas de alto valor ecológico, la movilización ciudadana demuestra que proteger el medio ambiente y construir bienestar no son objetivos opuestos.",
@@ -441,76 +558,6 @@
     "portada": "img/columnas/portada-cambiando-el-dilema-del-desarrollo.jpg",
     "link": "publicaciones/columnas/sol/cambiando-el-dilema-del-desarrollo.html",
     "original": "https://oem.com.mx/elsoldemexico/analisis/cambiando-el-dilema-del-desarrollo-el-poder-de-la-sociedad-civil-30248979"
-  },
-  {
-    "id": "quien-decide-que-nos-indigna",
-    "titulo": "¿Quién decide qué nos indigna?",
-    "resumen": "Cuando las noticias dejan de ser homogéneas y cada quien recibe una realidad informativa distinta, conviene preguntarse quién interviene en esa construcción y qué conflictos quedan fuera de la conversación.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "3 min",
-    "autor": "Victoria Saucedo",
-    "autorSlug": "victoria",
-    "autorFoto": "img/victoria-saucedo.jpg",
-    "tema": [
-      "Mundo",
-      "Cohesión social"
-    ],
-    "temaSlug": [
-      "mundo",
-      "cohesion"
-    ],
-    "fecha": "2026-10-02",
-    "portada": "img/columnas/portada-quien-decide-que-nos-indigna.jpg",
-    "link": "publicaciones/columnas/sol/quien-decide-que-nos-indigna.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/quien-decide-que-nos-indigna-32379892"
-  },
-  {
-    "id": "puede-existir-una-sociedad-pacifica-sin-seguridad-para-las-mujeres",
-    "titulo": "¿Puede existir una sociedad pacífica sin seguridad para las mujeres?",
-    "resumen": "El caso de Jane Doe contra Cornell y la fraternidad Chi Phi muestra que el avance de las mujeres en la educación superior no basta si las instituciones no garantizan su seguridad, condición indispensable para una sociedad pacífica.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "2 min",
-    "autor": "Daniela Tapia",
-    "autorSlug": "daniela-tapia",
-    "autorFoto": "img/daniela-tapia.jpg",
-    "tema": [
-      "Mundo",
-      "Violencia estructural",
-      "Cohesión social"
-    ],
-    "temaSlug": [
-      "mundo",
-      "violencia",
-      "cohesion"
-    ],
-    "fecha": "2026-10-09",
-    "portada": "img/columnas/portada-puede-existir-una-sociedad-pacifica-sin-seguridad-para-las-mujeres.jpg",
-    "link": "publicaciones/columnas/sol/puede-existir-una-sociedad-pacifica-sin-seguridad-para-las-mujeres.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/puede-existir-una-sociedad-pacifica-sin-seguridad-para-las-mujeres-32498095"
-  },
-  {
-    "id": "paz-y-justicia-el-nobel-2026-a-navi-pillay",
-    "titulo": "Paz y justicia: el Nobel 2026 a Navi Pillay",
-    "resumen": "El Nobel de la Paz 2026 a la jurista Navi Pillay permite ver cómo investigar crímenes internacionales y garantizar derechos contribuye a la paz positiva, en un momento en que el derecho internacional pierde peso.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "2 min",
-    "autor": "Alexa Munguía",
-    "autorSlug": "alexa",
-    "autorFoto": "img/alexa-munguia.jpg",
-    "tema": [
-      "Mundo",
-      "Geopolítica",
-      "Violencia estructural"
-    ],
-    "temaSlug": [
-      "mundo",
-      "geopolitica",
-      "violencia"
-    ],
-    "fecha": "2026-10-16",
-    "portada": "img/columnas/portada-paz-y-justicia-el-nobel-2026-a-navi-pillay.jpg",
-    "link": "publicaciones/columnas/sol/paz-y-justicia-el-nobel-2026-a-navi-pillay.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/paz-y-justicia-el-nobel-2026-a-navi-pillay-32617221"
   },
   {
     "id": "cuando-el-miedo-se-vuelve-rutina",
@@ -840,9 +887,31 @@
     "original": "https://oem.com.mx/elsoldemexico/analisis/cuando-el-silencio-tambien-toma-partido-28213092"
   },
   {
-    "id": "lo-que-no-se-ve-tambien-se-gobierna",
-    "titulo": "Lo que no se ve también se gobierna",
-    "resumen": "Con diez mil personas marchando en Guadalajara por agua limpia y miles de solicitudes por desabasto en Iztapalapa, la crisis del agua muestra que gobernar también es mantener lo que no se ve y anticiparse a los problemas, en lugar de esperar a que sean visibles.",
+    "id": "el-costo-de-vivir-con-prisa",
+    "titulo": "El costo de vivir con prisa",
+    "resumen": "La aceleración convirtió la velocidad en norma: con datos de la ENOE y de la OMS y la OIT sobre jornadas largas, y las ideas de Thompson, Galtung y Rosa, esta columna muestra la prisa como un arreglo social que reparte desigualmente el tiempo y adelgaza la convivencia.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Daniela Manzanarez",
+    "autorSlug": "daniela",
+    "autorFoto": "img/daniela-manzanarez.jpg",
+    "tema": [
+      "Violencia estructural",
+      "Cohesión social"
+    ],
+    "temaSlug": [
+      "violencia",
+      "cohesion"
+    ],
+    "fecha": "2026-01-30",
+    "portada": "img/columnas/portada-el-costo-de-vivir-con-prisa.jpg",
+    "link": "publicaciones/columnas/sol/el-costo-de-vivir-con-prisa.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/el-costo-de-vivir-con-prisa-28062880"
+  },
+  {
+    "id": "defender-la-vida-y-pagar-con-la-muerte",
+    "titulo": "Defender la vida y pagar con la muerte",
+    "resumen": "El juicio por el asesinato del defensor amazónico Quinto Inuma en Perú es una excepción en una región donde la violencia contra quienes defienden el territorio queda impune; desde la paz positiva, proteger a las personas defensoras es condición para cualquier política ambiental y de desarrollo sostenible.",
     "medio": "El Sol de México",
     "tiempoLectura": "2 min",
     "autor": "Thali Kleinfinger",
@@ -856,101 +925,32 @@
       "mexico",
       "violencia"
     ],
-    "fecha": "2026-10-23",
-    "portada": "img/columnas/portada-lo-que-no-se-ve-tambien-se-gobierna.jpg",
-    "link": "publicaciones/columnas/sol/lo-que-no-se-ve-tambien-se-gobierna.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/lo-que-no-se-ve-tambien-se-gobierna-32737406"
+    "fecha": "2026-01-23",
+    "portada": "img/columnas/portada-defender-la-vida-y-pagar-con-la-muerte.jpg",
+    "link": "publicaciones/columnas/sol/defender-la-vida-y-pagar-con-la-muerte.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/defender-la-vida-y-pagar-con-la-muerte-27872903"
   },
   {
-    "id": "confianza-y-violencia",
-    "titulo": "Confianza y violencia",
-    "resumen": "Las protestas estudiantiles en Francia, marcadas por miles de detenciones de menores y episodios de violencia, plantean qué tanta confianza en el Estado pueden construir los adolescentes cuando su primera experiencia de participación política es la represión y el miedo.",
+    "id": "mi-algoritmo-me-miente-y-el-tuyo-a-ti-tambien",
+    "titulo": "Mi algoritmo me miente y el tuyo a ti también",
+    "resumen": "Los algoritmos de las redes sociales nos hacen creer que lo que vemos es la única verdad, convierten el desacuerdo en enemistad y dejan terreno fértil a gobiernos polarizadores; salir de la burbuja y compartir nuestras perspectivas es condición para construir paz.",
     "medio": "El Sol de México",
     "tiempoLectura": "2 min",
-    "autor": "Fernando de la Parra",
-    "autorSlug": "fernando",
+    "autor": "Goretty Espíndola",
+    "autorSlug": "goretty",
+    "autorFoto": "img/goretty-espindola.jpg",
     "tema": [
       "Mundo",
-      "Violencia estructural"
-    ],
-    "temaSlug": [
-      "mundo",
-      "violencia"
-    ],
-    "fecha": "2026-10-30",
-    "portada": "img/columnas/portada-confianza-y-violencia.jpg",
-    "link": "publicaciones/columnas/sol/confianza-y-violencia.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/confianza-y-violencia-32862370"
-  },
-  {
-    "id": "la-islamofobia-no-necesita-pasaporte",
-    "titulo": "La islamofobia no necesita pasaporte",
-    "resumen": "Tras los fallos que permiten el hiyab en la foto del pasaporte mexicano, los comentarios de odio en redes y las imágenes generadas con IA revelan una islamofobia que, como violencia cultural según Galtung, debilita la paz positiva; la educación y la información veraz son la respuesta.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "2 min",
-    "autor": "Patricio Álvarez",
-    "autorSlug": "patricio",
-    "autorFoto": "img/patricio-alvarez.jpg",
-    "tema": [
-      "México",
-      "Violencia estructural",
-      "Cohesión social"
-    ],
-    "temaSlug": [
-      "mexico",
-      "violencia",
-      "cohesion"
-    ],
-    "fecha": "2026-11-06",
-    "portada": "img/columnas/portada-la-islamofobia-no-necesita-pasaporte.jpg",
-    "link": "publicaciones/columnas/sol/la-islamofobia-no-necesita-pasaporte.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/la-islamofobia-no-necesita-pasaporte-32980596"
-  },
-  {
-    "id": "israel-el-desafio-de-construir-paz-en-una-sociedad-dividida",
-    "titulo": "Israel: el desafío de construir paz en una sociedad dividida",
-    "resumen": "Tras las elecciones, el presidente Herzog encargó a Gadi Eisenkot formar gobierno aunque el Likud obtuvo más escaños; la fragmentación política, el juicio a Netanyahu y las disputas judiciales y militares ponen a prueba la capacidad de las instituciones de Israel para sostener una paz positiva en una sociedad dividida.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "2 min",
-    "autor": "Alejandra Nurko Benbassat",
-    "autorSlug": "alejandra",
-    "autorFoto": "img/alejandra-nurko.jpg",
-    "tema": [
-      "Mundo",
-      "Geopolítica",
       "Cohesión social"
     ],
     "temaSlug": [
       "mundo",
-      "geopolitica",
       "cohesion"
     ],
-    "fecha": "2026-11-13",
-    "portada": "img/columnas/portada-israel-el-desafio-de-construir-paz-en-una-sociedad-dividida.jpg",
-    "link": "publicaciones/columnas/sol/israel-el-desafio-de-construir-paz-en-una-sociedad-dividida.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/israel-el-desafio-de-construir-paz-en-una-sociedad-dividida-33103962"
-  },
-  {
-    "id": "el-auto-necesidad-o-privilegio",
-    "titulo": "El auto, ¿necesidad o privilegio?",
-    "resumen": "Mantener un auto cuesta al menos $3,300 al mes, más de 20% del ingreso para casi la mitad de los trabajadores; aun así el parque vehicular crece mientras el transporte público cobra su costo en tiempo, una forma de violencia estructural que una planeación urbana centrada en el transporte colectivo podría revertir.",
-    "medio": "El Sol de México",
-    "tiempoLectura": "2 min",
-    "autor": "María Paula Flores",
-    "autorSlug": "maria-paula",
-    "autorFoto": "img/maria-paula-flores.jpg",
-    "tema": [
-      "México",
-      "Violencia estructural"
-    ],
-    "temaSlug": [
-      "mexico",
-      "violencia"
-    ],
-    "fecha": "2026-11-20",
-    "portada": "img/columnas/portada-el-auto-necesidad-o-privilegio.jpg",
-    "link": "publicaciones/columnas/sol/el-auto-necesidad-o-privilegio.html",
-    "original": "https://oem.com.mx/elsoldemexico/analisis/el-auto-necesidad-o-privilegio-33215956"
+    "fecha": "2026-01-16",
+    "portada": "img/columnas/portada-mi-algoritmo-me-miente-y-el-tuyo-a-ti-tambien.jpg",
+    "link": "publicaciones/columnas/sol/mi-algoritmo-me-miente-y-el-tuyo-a-ti-tambien.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/mi-algoritmo-me-miente-y-el-tuyo-a-ti-tambien-27695243"
   },
   {
     "id": "el-dia-despues-en-venezuela",
