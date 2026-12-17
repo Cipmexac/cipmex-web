@@ -1,5 +1,27 @@
 [
   {
+    "id": "mi-algoritmo-me-miente-y-el-tuyo-a-ti-tambien",
+    "titulo": "Mi algoritmo me miente y el tuyo a ti también",
+    "resumen": "Los algoritmos de las redes sociales nos hacen creer que lo que vemos es la única verdad, convierten el desacuerdo en enemistad y dejan terreno fértil a gobiernos polarizadores; salir de la burbuja y compartir nuestras perspectivas es condición para construir paz.",
+    "medio": "El Sol de México",
+    "tiempoLectura": "2 min",
+    "autor": "Goretty Espíndola",
+    "autorSlug": "goretty",
+    "autorFoto": "img/goretty-espindola.jpg",
+    "tema": [
+      "Mundo",
+      "Cohesión social"
+    ],
+    "temaSlug": [
+      "mundo",
+      "cohesion"
+    ],
+    "fecha": "2026-01-16",
+    "portada": "img/columnas/portada-mi-algoritmo-me-miente-y-el-tuyo-a-ti-tambien.jpg",
+    "link": "publicaciones/columnas/sol/mi-algoritmo-me-miente-y-el-tuyo-a-ti-tambien.html",
+    "original": "https://oem.com.mx/elsoldemexico/analisis/mi-algoritmo-me-miente-y-el-tuyo-a-ti-tambien-27695243"
+  },
+  {
     "id": "defender-la-vida-y-pagar-con-la-muerte",
     "titulo": "Defender la vida y pagar con la muerte",
     "resumen": "El juicio por el asesinato del defensor amazónico Quinto Inuma en Perú es una excepción en una región donde la violencia contra quienes defienden el territorio queda impune; desde la paz positiva, proteger a las personas defensoras es condición para cualquier política ambiental y de desarrollo sostenible.",
