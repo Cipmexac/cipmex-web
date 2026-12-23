@@ -41,7 +41,8 @@
      mostrando con normalidad. */
   var ARCHIVOS_DE_COLUMNAS = [
     'data/columnas-sol.json',
-    'data/columnas-nmas.json'
+    'data/columnas-nmas.json',
+    'data/columnas-universal.json'
   ];
 
   function cargar(base, callback) {
