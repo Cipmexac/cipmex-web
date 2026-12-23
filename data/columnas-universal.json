@@ -130,5 +130,27 @@
     "portada": "img/universal/portada-trump-podria-intervenir-en-un-octavo-pais-mali-que-hay-detras.jpg",
     "link": "publicaciones/columnas/universal/trump-podria-intervenir-en-un-octavo-pais-mali-que-hay-detras.html",
     "original": "https://www.eluniversal.com.mx/opinion/mauricio-meschoulam/trump-podria-intervenir-en-un-octavo-pais-mali-que-hay-detras/"
+  },
+  {
+    "id": "ceuta-entre-la-crisis-migratoria-y-el-mensaje-politico",
+    "titulo": "Ceuta: entre la crisis migratoria y el mensaje político",
+    "resumen": "Entre 40 y 65 mil personas, en su mayoría marroquíes, entraron a Ceuta en pocos días; la columna ordena las hipótesis —desinformación, redes de tráfico y una posible relajación del control marroquí— y los efectos políticos para Sánchez, la ultraderecha europea y la geopolítica del Magreb.",
+    "medio": "El Universal",
+    "tiempoLectura": "7 min",
+    "autor": "Mauricio Meschoulam",
+    "autorSlug": "mauricio",
+    "autorFoto": "img/mauricio-meschoulam.jpg",
+    "tema": [
+      "Geopolítica",
+      "Mundo"
+    ],
+    "temaSlug": [
+      "geopolitica",
+      "mundo"
+    ],
+    "fecha": "2026-08-03",
+    "portada": "img/universal/portada-ceuta-entre-la-crisis-migratoria-y-el-mensaje-politico.jpg",
+    "link": "publicaciones/columnas/universal/ceuta-entre-la-crisis-migratoria-y-el-mensaje-politico.html",
+    "original": "https://www.eluniversal.com.mx/opinion/mauricio-meschoulam/ceuta-entre-la-crisis-migratoria-y-el-mensaje-politico/"
   }
 ]
