@@ -20,5 +20,27 @@
     "portada": "img/universal/portada-mi-despedida-de-el-universal.jpg",
     "link": "publicaciones/columnas/universal/mi-despedida-de-el-universal.html",
     "original": "https://www.eluniversal.com.mx/opinion/mauricio-meschoulam/mi-despedida-de-el-universal/"
+  },
+  {
+    "id": "el-dia-d-economico-contra-iran-causas-posibles-respuestas-y-factores-a-observar",
+    "titulo": "El Día D económico contra Irán: causas, posibles respuestas y factores a observar",
+    "resumen": "Washington activa su \"Día D económico\" contra Irán, con sanciones secundarias a terceros países, tras no lograr con la guerra, el bloqueo ni la diplomacia doblegar al régimen; la columna analiza las causas, las posibles respuestas de Teherán y cuatro factores que definirán si la estrategia funciona.",
+    "medio": "El Universal",
+    "tiempoLectura": "6 min",
+    "autor": "Mauricio Meschoulam",
+    "autorSlug": "mauricio",
+    "autorFoto": "img/mauricio-meschoulam.jpg",
+    "tema": [
+      "Geopolítica",
+      "Mundo"
+    ],
+    "temaSlug": [
+      "geopolitica",
+      "mundo"
+    ],
+    "fecha": "2026-08-24",
+    "portada": "img/universal/portada-el-dia-d-economico-contra-iran-causas-posibles-respuestas-y-factores-a-observar.jpg",
+    "link": "publicaciones/columnas/universal/el-dia-d-economico-contra-iran-causas-posibles-respuestas-y-factores-a-observar.html",
+    "original": "https://www.eluniversal.com.mx/opinion/mauricio-meschoulam/el-dia-d-economico-contra-iran-causas-posibles-respuestas-y-factores-a-observar/"
   }
 ]
