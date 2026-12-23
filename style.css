@@ -668,3 +668,8 @@ footer.rico { background: var(--azul); padding: 32px 0; margin-top: 8px; }
   .dropdown-menu { position: static; opacity: 1; visibility: visible; transform: none; box-shadow: none; border: none; margin: 0; min-width: 0; max-height: 0; overflow: hidden; padding: 0; border-radius: 8px; background: var(--fondo-card); transition: max-height 0.25s ease, padding 0.25s ease; }
   .nav-item-dropdown.abierto .dropdown-menu { max-height: 320px; padding: 4px 0 10px 14px; }
 }
+
+/* Menú superior en escritorio: el enlace de texto "Contacto" se oculta porque ya está el botón azul "Contactar" (mismo destino). En celular el botón no se muestra, así que ahí el enlace "Contacto" del menú se queda. */
+@media (min-width: 721px) {
+  header nav ul > li:last-child { display: none; }
+}
