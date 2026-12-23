@@ -1,0 +1,24 @@
+[
+  {
+    "id": "mi-despedida-de-el-universal",
+    "titulo": "Mi despedida de El Universal",
+    "resumen": "Tras más de quince años como colaborador de El Universal, Mauricio Meschoulam se despide con un recuento de lo escrito desde 2010: la Primavera Árabe, Ucrania, Medio Oriente, la pandemia y la falta de paz en México, y un agradecimiento a quienes le abrieron la puerta.",
+    "medio": "El Universal",
+    "tiempoLectura": "6 min",
+    "autor": "Mauricio Meschoulam",
+    "autorSlug": "mauricio",
+    "autorFoto": "img/mauricio-meschoulam.jpg",
+    "tema": [
+      "Reflexión",
+      "Mundo"
+    ],
+    "temaSlug": [
+      "reflexion",
+      "mundo"
+    ],
+    "fecha": "2026-08-29",
+    "portada": "img/universal/portada-mi-despedida-de-el-universal.jpg",
+    "link": "publicaciones/columnas/universal/mi-despedida-de-el-universal.html",
+    "original": "https://www.eluniversal.com.mx/opinion/mauricio-meschoulam/mi-despedida-de-el-universal/"
+  }
+]
